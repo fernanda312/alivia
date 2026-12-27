@@ -530,7 +530,7 @@ function renderChips(){const cats=['Todos',...new Set(PROD.map(p=>p.cat))];
 function setCat(c){catAtual=c;renderChips();renderGrid()}
 function renderGrid(){const list=PROD.filter(p=>catAtual==='Todos'||p.cat===catAtual);
  $('#grid').innerHTML=list.map((p,i)=>`<article class="prod" onclick="openProd('${p.id}')">
-  <div class="im" data-n="${String(i+1).padStart(2,'0')}"><img src="${p.img}" alt="${esc(p.nome)}" loading="lazy"></div>
+  <div class="im" data-n="${String(i+1).padStart(2,'0')}"><img src="${p.img}" alt="${esc(p.nome)}" loading="eager"></div>
   <div class="cat">${p.cat}</div><h3>${esc(p.nome)}</h3>
   <div class="pr"><span class="price">${mt(p.preco)}</span><span class="go">→</span></div></article>`).join('')}
 renderChips();renderGrid();
@@ -582,7 +582,7 @@ function setCat2(c){cat2=c;renderChips2();renderGrid2()}
 function renderGrid2(){const q=($('#busca2').value||'').trim().toLowerCase();
  const list=PROD2.filter(p=>(cat2==='Todos'||p.cat===cat2)&&(!q||p.nome.toLowerCase().includes(q)||p.cat.toLowerCase().includes(q)));
  $('#grid2').innerHTML=list.length?list.map((p,i)=>`<article class="prod" onclick="openProd('${p.id}')">
-  <div class="im" data-n="${String(i+1).padStart(2,'0')}"><img src="${p.img}" alt="${esc(p.nome)}" loading="lazy"></div>
+  <div class="im" data-n="${String(i+1).padStart(2,'0')}"><img src="${p.img}" alt="${esc(p.nome)}" loading="eager"></div>
   <div class="cat">${p.cat}</div><h3>${esc(p.nome)}</h3>
   <div class="pr"><span class="price">${mt(p.preco)}</span><span class="go">→</span></div></article>`).join('')
  :'<p class="vazio">Nenhum produto encontrado. Fale connosco no chat e confirmamos.</p>'}
