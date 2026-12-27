@@ -273,7 +273,7 @@ footer .flogo{font-family:'Marcellus',serif;font-size:22px;letter-spacing:.3em;c
 #carteira{position:fixed;left:0;top:38vh;width:74px;z-index:55;pointer-events:none;opacity:0;filter:drop-shadow(0 22px 28px rgba(0,0,0,.65));will-change:transform,opacity}
 @media(prefers-reduced-motion:reduce){#carteira{display:none}}
 </style>
-<style>img[src^="img/"],img[src^="assets/"]{opacity:0!important}</style></head>
+<style>img[src^="img/"],img[src^="assets/"]{opacity:0!important}</style><style id="fix20261227e">@media(max-width:760px){*{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}.reveal{transition-duration:.45s!important;transition-delay:0s!important}#clipper,#clipperTrail,#clipperSoundBtn{display:none!important}}html,body{overflow-x:hidden!important}img{max-width:100%}</style></head>
 <body>
 <div id="progress"></div>
 
@@ -301,7 +301,7 @@ footer .flogo{font-family:'Marcellus',serif;font-size:22px;letter-spacing:.3em;c
 
 <div class="hero" id="inicio">
   <div class="shine"></div>
-  <div class="frame"><img src="img/hero-ultra.webp" fetchpriority="high" alt="Farmacêutica negra nas prateleiras da farmácia Alivia"></div>
+  <div class="frame"><img loading="lazy" decoding="async" src="img/hero-ultra.webp" fetchpriority="high" alt="Farmacêutica negra nas prateleiras da farmácia Alivia"></div>
   <div class="herotxt">
     <h1><span>A</span><span>L</span><span>I</span><span>V</span><span>I</span><span>A</span></h1>
     <div class="line"></div>
@@ -346,21 +346,21 @@ footer .flogo{font-family:'Marcellus',serif;font-size:22px;letter-spacing:.3em;c
     <h2 class="reveal">Uma farmácia melhor,<br>pensada para si.</h2>
 
     <div class="feat reveal">
-      <div class="im"><img src="img/consulta2.jpg" alt="Farmacêutica a entregar medicamentos a uma cliente"></div>
+      <div class="im"><img loading="lazy" decoding="async" src="img/consulta2.jpg" alt="Farmacêutica a entregar medicamentos a uma cliente"></div>
       <div><div class="num">— 01</div><h3>Fale com farmacêuticos, em privado</h3>
       <p>Dúvidas sobre um produto, uma receita ou um cuidado? A nossa equipa responde pelo chat do site, com calma e sem pressa, todos os dias.</p>
       <p style="margin-top:20px"><button class="btn" onclick="openChat()">Abrir o chat</button></p></div>
     </div>
 
     <div class="feat rev reveal">
-      <div class="im"><img src="img/pele.jpg" alt="Mulher a cuidar da pele"></div>
+      <div class="im"><img loading="lazy" decoding="async" src="img/pele.jpg" alt="Mulher a cuidar da pele"></div>
       <div><div class="num">— 02</div><h3>Cuidado da pele com aconselhamento</h3>
       <p>Protetor solar, água termal e dermocosmética escolhidos para a pele negra e para o sol de Moçambique, com preços claros em meticais.</p>
       <p style="margin-top:20px"><a class="btn" href="#produtos" onclick="setCat('Pele')">Ver cuidado da pele</a></p></div>
     </div>
 
     <div class="feat reveal">
-      <div class="im"><img src="img/familia2.jpg" alt="Família em casa"></div>
+      <div class="im"><img loading="lazy" decoding="async" src="img/familia2.jpg" alt="Família em casa"></div>
       <div><div class="num">— 03</div><h3>Tudo gerido pelo telemóvel</h3>
       <p>Conta simples com as suas encomendas, receitas enviadas e histórico. Encomende em minutos e receba hoje, em casa ou no trabalho.</p>
       <p style="margin-top:20px"><button class="btn" onclick="openAuth('reg')">Criar conta grátis</button></p></div>
@@ -373,8 +373,8 @@ footer .flogo{font-family:'Marcellus',serif;font-size:22px;letter-spacing:.3em;c
     <div class="kicker reveal">Cuidado ao vivo</div>
     <h2 class="reveal">A pele, cuidada com calma.</h2>
     <div class="vgrid">
-      <figure class="vcard reveal"><video autoplay muted loop playsinline preload="metadata" poster="img/pele.jpg" src="https://videos.pexels.com/video-files/5937387/5937387-hd_1080_1920_24fps.mp4"></video><figcaption>Rotina de pele</figcaption></figure>
-      <figure class="vcard reveal"><video autoplay muted loop playsinline preload="metadata" poster="img/pele.jpg" src="https://videos.pexels.com/video-files/7390069/7390069-hd_1080_1920_30fps.mp4"></video><figcaption>Hidratação diária</figcaption></figure>
+      <figure class="vcard reveal"><video data-autoplay="1" muted loop playsinline preload="metadata" poster="img/pele.jpg" src="https://videos.pexels.com/video-files/5937387/5937387-hd_1080_1920_24fps.mp4"></video><figcaption>Rotina de pele</figcaption></figure>
+      <figure class="vcard reveal"><video data-autoplay="1" muted loop playsinline preload="metadata" poster="img/pele.jpg" src="https://videos.pexels.com/video-files/7390069/7390069-hd_1080_1920_30fps.mp4"></video><figcaption>Hidratação diária</figcaption></figure>
     </div>
   </div>
 </section>
@@ -431,7 +431,7 @@ footer .flogo{font-family:'Marcellus',serif;font-size:22px;letter-spacing:.3em;c
 <!-- sobre / contacto -->
 <section class="sobre" id="sobre">
   <div class="wrap sobregrid">
-    <div class="im reveal"><img src="img/interior2.jpg" alt="Interior da farmácia Alivia"></div>
+    <div class="im reveal"><img loading="lazy" decoding="async" src="img/interior2.jpg" alt="Interior da farmácia Alivia"></div>
     <div class="reveal" id="contacto">
       <div class="kicker">Sobre nós</div>
       <h2>Uma farmácia de bairro, com entrega moderna.</h2>
@@ -484,7 +484,7 @@ footer .flogo{font-family:'Marcellus',serif;font-size:22px;letter-spacing:.3em;c
 <div class="modal" id="modal" onclick="if(event.target===this)closeModal()"><div class="sheet" id="sheet"></div></div>
 <div class="toast" id="toast"></div>
 
-<script src="img-1.js?v=20261227d"></script><script>window.__IMG_LAZY=['img-2.js?v=20261227d','img-3.js?v=20261227d','img-4.js?v=20261227d','img-5.js?v=20261227d','img-6.js?v=20261227d'];</script><script src="img-swap.js?v=20261227d"></script><script src="supabase.js?v=20261227d"></script>
+<script src="img-1.js?v=20261227e"></script><script>window.__IMG_LAZY=['img-2.js?v=20261227e','img-3.js?v=20261227e','img-4.js?v=20261227e','img-5.js?v=20261227e','img-6.js?v=20261227e'];</script><script defer src="img-swap.js?v=20261227e"></script><script src="supabase.js?v=20261227e"></script>
 <script>
 const $=s=>document.querySelector(s);
 const store={get(k,d){try{return JSON.parse(localStorage.getItem('alivia_'+k))??d}catch(e){return d}},set(k,v){localStorage.setItem('alivia_'+k,JSON.stringify(v))}};
@@ -644,7 +644,7 @@ function openAccount(){const email=user();if(!email)return openAuth();
 /* produto + encomenda */
 let cur=null,qtd=1;
 function openProd(id){cur=[...PROD,...PROD2].find(p=>p.id===id);qtd=1;
- show(`<button class="x" onclick="closeModal()">×</button><img class="detimg" src="${cur.img}" alt="${esc(cur.nome)}">
+ show(`<button class="x" onclick="closeModal()">×</button><img loading="lazy" decoding="async" class="detimg" src="${cur.img}" alt="${esc(cur.nome)}">
  <div class="pad" style="padding-top:26px">
  <div class="kicker">${cur.cat} · Sem receita</div><h3>${esc(cur.nome)}</h3>
  <p style="color:var(--mut);margin-top:8px">${cur.desc}</p>
@@ -813,5 +813,16 @@ addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});upd()})
  sync();
 })();
 </script>
-</body>
+<script id="fix20261227e">(function(){
+function M(){return window.IMG||(typeof IMG!=='undefined'?IMG:null)}
+function scan(){var m=M();document.querySelectorAll('img[src],video[poster]').forEach(function(el){var s=el.getAttribute('src');if(m&&s&&m[s]&&s!==m[s])el.src=m[s];var p=el.getAttribute('poster');if(m&&p&&m[p])el.poster=m[p];if(el.tagName==='VIDEO'&&s&&window.MEDIA&&MEDIA[s]&&el.src!==MEDIA[s])el.src=MEDIA[s];});}
+var n=0,t=setInterval(function(){scan();if(++n>50)clearInterval(t)},400);
+window.addEventListener('load',function(){scan();setTimeout(scan,800);});
+document.addEventListener('DOMContentLoaded',function(){
+ scan();
+ var vids=document.querySelectorAll('video');
+ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){v.preload='auto';var pr=v.play&&v.play();if(pr&&pr.catch)pr.catch(function(){});}else if(v.pause)v.pause();});},{threshold:.15});vids.forEach(function(v){io.observe(v)});}
+ setTimeout(function(){document.querySelectorAll('.reveal').forEach(function(el){var r=el.getBoundingClientRect();if(r.top<innerHeight*1.2)el.classList.add('in')});},1600);
+});
+})();</script></body>
 </html>
